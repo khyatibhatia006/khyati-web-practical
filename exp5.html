@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 align="center">Student Registration Form</h1>
+    <hr><br>
+
+    <form method="post" action="submit.html" align="center">
+
+        <div>
+            <label for="Full Name" >Full Name:</label>
+            <input type="text" name="Full Name" placeholder="Enter Your Full Name"  > 
+        </div>
+        <br>
+        <div>
+            <label for="Email">E-mail:</label>
+            <input type="email" name="Email" placeholder="Enter Your Email Address">
+        </div>
+        <br>
+        <div>
+            <label for="Password">Password</label>
+            <input type="Password" name="password" placeholder="Enter Your Password">
+        </div>
+        <br>
+        <div>
+            <label for="Gender"> Gender:</label>
+            <input type="radio" name="Gender" value="Male" required> Male
+             <input type="radio" name="Gender" value="Female" required> Female
+              <input type="radio" name="Gender" value="Other" required> Other
+        </div>
+        <br>
+        <div>
+            <label for="Course">Course:</label>
+            <select name="Course" id="Course" required>
+                <option type="course">select course</option>
+                <option type="B.tech">B.tech</option>
+             <option type="M.tech">M.tech</option>
+              <option type="BCA">BCA</option>
+               <option type="MCA">MCA</option>
+                <option type="MBA">MBA</option>
+            </select>
+        </div>
+        <br>
+        <div>
+            <label for="Contact No.">Contact No.</label>
+            <input type="tel" name="Contact no." placeholder="Enter Phone Number" required pattern="0-9">
+        </div>
+        <br>
+        <div>
+            <label for="Address">Address:</label><br>
+            <textarea name="Address" rows="4" cols="40" placeholder="Enter Your Address"></textarea>
+        </div>
+        <br>
+        
+        <input type="Submit"value=" Submit">
+        <input type="Reset" value="reset">
+         <hr>
+         
+         &copy; 2025 Student Registration Form. All right reserved.
+    
+    </form>
+</body>
+</html>
