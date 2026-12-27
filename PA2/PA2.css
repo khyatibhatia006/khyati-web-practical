@@ -1,0 +1,118 @@
+
+body {
+    background-color: #eaf3ff;
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    width: 400px;
+    background-color: white;
+    border: 2px solid #007bff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0px 4px 15px lightgray;
+}
+
+h1 {
+    background-color: #043467;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+    font-size: 25px;
+}
+
+form {
+    padding: 25px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid gray;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.gender {
+    margin-bottom: 18px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+input[type="submit"] {
+    background-color: #042951;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 50%;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+input[type="reset"] {
+    background-color: #dddddd;
+    color: black;
+    border: none;
+    padding: 12px;
+    width: 50%;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: darkblue;
+}
+
+.container {
+    width: 500px;
+    max-width: 95%;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    align-items: center;
+    gap: 20px 10px;
+}
+
+label {
+    margin-bottom: 0;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select {
+    margin-bottom: 0;
+    width: 100%;
+    min-width: 0;
+}
+
+.gender {
+    margin-bottom: 0;
+}
+
+.buttons {
+    grid-column: 1 / 3;
+    display: flex;
+    gap: 15px;
+}
